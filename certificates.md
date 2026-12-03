@@ -15,3 +15,5 @@ English-for-IT-1 : https://www.credly.com/badges/05989a0e-9adb-4649-9900-bfd73db
 
 English-for-IT-2 : https://www.credly.com/badges/8a64a93d-155a-43ed-9019-0a643e7bc5c1/public_url
 <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="8a64a93d-155a-43ed-9019-0a643e7bc5c1" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
+
+API-Testing-Path-v12 (Postman Academy) : https://verify.skilljar.com/c/fjdxioawh38v

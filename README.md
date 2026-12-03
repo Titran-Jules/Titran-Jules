@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <b>6</b> verified credentials &nbsp;·&nbsp; <b>2</b> products shipped end to end &nbsp;·&nbsp; <b>5</b> languages &nbsp;·&nbsp; open to internships
+  <b>7</b> verified credentials &nbsp;·&nbsp; <b>2</b> products shipped end to end &nbsp;·&nbsp; <b>5</b> languages &nbsp;·&nbsp; open to internships
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
@@ -22,7 +22,7 @@ I care about the parts users never see — schema design, auth, error handling �
 
 - **Product-minded** — I start from the user problem, then pick the stack.
 - **End to end** — React and TypeScript in front, Spring Boot or Node behind, PostgreSQL underneath.
-- **Team-ready** — solo builds plus collaborative work with [`hei-tech-dev-team`](https://github.com/hei-tech-dev-team).
+- **Team-ready** — solo builds or collaborative work. Current team : [`hei-tech-dev-team`](https://github.com/hei-tech-dev-team).
 
 **Education** — Software engineer, HEI · Antananarivo, Madagascar.
 
@@ -62,16 +62,21 @@ Connects talent and recruiters in Madagascar: dual talent/recruiter interfaces, 
 
 ## 03 · Credentials
 
-Six certifications from **Cisco Networking Academy**, each one verifiable on Credly — two Python tracks, a data foundation, networking fundamentals and professional English.
+Seven certifications — six from **Cisco Networking Academy**, one from **Postman Academy**. All verifiable, and the signed PDFs are in [`certificates/`](certificates) if you'd rather read the documents than the badges.
 
-| Credential | Domain | Proof |
-|:--|:--|:--:|
-| ![Python Essentials 1](https://img.shields.io/badge/Python_Essentials_1-0F172A?style=flat-square&logo=python&logoColor=FFD43B) | Programming | [Verify →](https://www.credly.com/badges/d36c90b2-439f-428d-a50e-bc02f0fbdbc5/public_url) |
-| ![Python Essentials 2](https://img.shields.io/badge/Python_Essentials_2-0F172A?style=flat-square&logo=python&logoColor=FFD43B) | Programming | [Verify →](https://www.credly.com/badges/7accf240-b70a-417f-a095-2f14f6036285/public_url) |
-| ![Data Science Essentials](https://img.shields.io/badge/Data_Science_Essentials-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E) | Data | [Verify →](https://www.credly.com/badges/671181b1-2ed3-4037-b664-eefdb8914425/public_url) |
-| ![Networking Basics](https://img.shields.io/badge/Networking_Basics-0F172A?style=flat-square&logo=cisco&logoColor=67E8F9) | Networking | [Verify →](https://www.credly.com/badges/f02a358a-c0ef-40ac-9864-ef10578d55ae/public_url) |
-| ![English for IT 1](https://img.shields.io/badge/English_for_IT_1-0F172A?style=flat-square&logo=googletranslate&logoColor=67E8F9) | Language | [Verify →](https://www.credly.com/badges/05989a0e-9adb-4649-9900-bfd73db1b6bf/public_url) |
-| ![English for IT 2](https://img.shields.io/badge/English_for_IT_2-0F172A?style=flat-square&logo=googletranslate&logoColor=67E8F9) | Language | [Verify →](https://www.credly.com/badges/8a64a93d-155a-43ed-9019-0a643e7bc5c1/public_url) |
+<a href="certificates">
+  <img src="assets/credentials.png" alt="Credential wall — Python Essentials 1 and 2, Data Science Essentials with Python, Networking Basics, English for IT 1 and 2, and API Testing Path" width="100%">
+</a>
+
+| Credential | Issued | Document | Verify |
+|:--|:--:|:--:|:--:|
+| ![Python Essentials 1](https://img.shields.io/badge/Python_Essentials_1-0F172A?style=flat-square&logo=python&logoColor=FFD43B) | Oct 2026 | [PDF →](certificates/Python_Essentials_1_certificate_titranj-gmail-com_8a9fb39b-f593-41a5-b31f-628e9c17ba7d.pdf) | [Credly →](https://www.credly.com/badges/d36c90b2-439f-428d-a50e-bc02f0fbdbc5/public_url) |
+| ![Python Essentials 2](https://img.shields.io/badge/Python_Essentials_2-0F172A?style=flat-square&logo=python&logoColor=FFD43B) | Oct 2026 | [PDF →](certificates/Python_Essentials_2_certificate_titranj-gmail-com_1a6c6bc8-e163-4670-8a75-72d07fec27cd.pdf) | [Credly →](https://www.credly.com/badges/7accf240-b70a-417f-a095-2f14f6036285/public_url) |
+| ![Data Science Essentials](https://img.shields.io/badge/Data_Science_Essentials-0F172A?style=flat-square&logo=scikitlearn&logoColor=F7931E) | Sep 2026 | [PDF →](certificates/Data_Science_Essentials_with_Python_certificate_titranj-gmail-com_8dda3fde-5034-4e19-bd32-d51d1c8e17d0.pdf) | [Credly →](https://www.credly.com/badges/671181b1-2ed3-4037-b664-eefdb8914425/public_url) |
+| ![Networking Basics](https://img.shields.io/badge/Networking_Basics-0F172A?style=flat-square&logo=cisco&logoColor=67E8F9) | Oct 2026 | [PDF →](certificates/Networking_Basics_certificate_titranj-gmail-com_c8c21dd1-9bd2-4909-8d12-7223c7b5a9d7.pdf) | [Credly →](https://www.credly.com/badges/f02a358a-c0ef-40ac-9864-ef10578d55ae/public_url) |
+| ![English for IT 1](https://img.shields.io/badge/English_for_IT_1-0F172A?style=flat-square&logo=googletranslate&logoColor=67E8F9) | Oct 2026 | [PDF →](certificates/English_for_IT_1_certificate_titranj-gmail-com_3e36a246-69b4-432d-833f-831609f06b1e.pdf) | [Credly →](https://www.credly.com/badges/05989a0e-9adb-4649-9900-bfd73db1b6bf/public_url) |
+| ![English for IT 2](https://img.shields.io/badge/English_for_IT_2-0F172A?style=flat-square&logo=googletranslate&logoColor=67E8F9) | Nov 2026 | [PDF →](certificates/English_for_IT_2_certificate_titranj-gmail-com_965dc636-ca20-4aed-af67-fbf1d5cdc796.pdf) | [Credly →](https://www.credly.com/badges/8a64a93d-155a-43ed-9019-0a643e7bc5c1/public_url) |
+| ![API Testing Path](https://img.shields.io/badge/API_Testing_Path-0F172A?style=flat-square&logo=postman&logoColor=FF6C37) | Sep 2026 | [PDF →](certificates/certificate-fjdxioawh38v-1790240738.pdf) | [Skilljar →](https://verify.skilljar.com/c/fjdxioawh38v) |
 
 ## 04 · Toolbox
 
@@ -140,8 +145,3 @@ Six certifications from **Cisco Networking Academy**, each one verifiable on Cre
   <a href="https://linkedin.com/in/YOUR_LINKEDIN">LinkedIn</a>
 </p>
 
-<!--
-  Before publishing, replace:
-  · YOUR_LINKEDIN         — twice (top badge row and footer)
-  · YOUR_ASALINK_REPO     — twice (image link and repository link)
--->
