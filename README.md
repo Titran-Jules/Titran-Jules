@@ -40,6 +40,12 @@ Connects talent and recruiters in Madagascar: dual talent and recruiter interfac
 
 Seven certifications, all verifiable — six from Cisco Networking Academy, one from Postman Academy. The signed PDFs are in [`certificates/`](certificates).
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/credentials.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/credentials-light.png">
+  <img src="assets/credentials-light.png" alt="Contact sheet of seven certificates: Python Essentials 1 and 2, Data Science Essentials with Python, Networking Basics, English for IT 1 and 2 from Cisco Networking Academy, and the Postman Academy API Testing Path.">
+</picture>
+
 | Credential | Issuer | Issued | Proof |
 |:--|:--|:--:|:--|
 | Python Essentials 1 | Cisco Networking Academy | Oct 2026 | [Credly](https://www.credly.com/badges/d36c90b2-439f-428d-a50e-bc02f0fbdbc5/public_url) · [PDF](certificates/Python_Essentials_1_certificate_titranj-gmail-com_8a9fb39b-f593-41a5-b31f-628e9c17ba7d.pdf) |
@@ -54,11 +60,11 @@ Seven certifications, all verifiable — six from Cisco Networking Academy, one 
 
 | Layer | Tools |
 |:--|:--|
-| Languages | JavaScript · TypeScript · Java · Python · SQL |
-| Frontend | React · Astro · Vite · Tailwind CSS · TanStack Query |
-| Backend | Node/Express · Spring Boot · JWT · Socket.IO |
-| Data | PostgreSQL · Supabase · Neon · Pandas · scikit-learn |
-| Ship it | Docker · Vercel · Netlify · Cloudflare · Git |
+| Languages | <img src="assets/logos/javascript.svg" height="13" alt="">&nbsp;JavaScript · <img src="assets/logos/typescript.svg" height="13" alt="">&nbsp;TypeScript · <img src="assets/logos/openjdk.svg" height="13" alt="">&nbsp;Java · <img src="assets/logos/python.svg" height="13" alt="">&nbsp;Python · SQL |
+| Frontend | <img src="assets/logos/react.svg" height="13" alt="">&nbsp;React · <img src="assets/logos/astro.svg" height="13" alt="">&nbsp;Astro · <img src="assets/logos/vite.svg" height="13" alt="">&nbsp;Vite · <img src="assets/logos/tailwindcss.svg" height="13" alt="">&nbsp;Tailwind CSS · <img src="assets/logos/reactquery.svg" height="13" alt="">&nbsp;TanStack Query |
+| Backend | <img src="assets/logos/nodedotjs.svg" height="13" alt="">&nbsp;Node · <img src="assets/logos/express.svg" height="13" alt="">&nbsp;Express · <img src="assets/logos/springboot.svg" height="13" alt="">&nbsp;Spring Boot · <img src="assets/logos/jsonwebtokens.svg" height="13" alt="">&nbsp;JWT · <img src="assets/logos/socketdotio.svg" height="13" alt="">&nbsp;Socket.IO |
+| Data | <img src="assets/logos/postgresql.svg" height="13" alt="">&nbsp;PostgreSQL · <img src="assets/logos/supabase.svg" height="13" alt="">&nbsp;Supabase · <img src="assets/logos/neon.svg" height="13" alt="">&nbsp;Neon · <img src="assets/logos/pandas.svg" height="13" alt="">&nbsp;Pandas · <img src="assets/logos/scikitlearn.svg" height="13" alt="">&nbsp;scikit-learn |
+| Ship it | <img src="assets/logos/docker.svg" height="13" alt="">&nbsp;Docker · <img src="assets/logos/vercel.svg" height="13" alt="">&nbsp;Vercel · <img src="assets/logos/netlify.svg" height="13" alt="">&nbsp;Netlify · <img src="assets/logos/cloudflare.svg" height="13" alt="">&nbsp;Cloudflare · <img src="assets/logos/git.svg" height="13" alt="">&nbsp;Git |
 
 ## Now
 
